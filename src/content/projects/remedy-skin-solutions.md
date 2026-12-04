@@ -64,7 +64,7 @@ gallery:
     size: standard
   - image: /images/curated/remedy-skin-solutions/EX-4.2_Leila Banta.png
     size: standard
-order: 0
+order: -27
 ---
 
 A collection of creative and design materials developed for Remedy, a dermatology and aesthetics clinic, spanning campaign development, promotional collateral, brochure redesign, and influencer PR kit design. The work centers on communicating the clinic's services and brand identity through editorial campaign imagery, cohesive graphic applications, and branded experiences.

@@ -35,9 +35,7 @@ gallery:
   - image: /images/curated/watercolor-hydration/WATERCOLOR HYDRATION_PACKAGING CONCEPT.png
     size: standard
   - image: /images/curated/watercolor-hydration/SOCMED 1.png
-    size: standard
-  - image: /images/curated/watercolor-hydration/SOCMED 2.png
-    size: standard
+    size: full
 order: -22
 ---
 

@@ -40,7 +40,7 @@ gallery:
     size: full
   - image: /images/curated/cheekyglo/Leila Banta_CHEEKYGLO Design Test_MAILER BOX MOCKUP.png
     size: full
-order: -29
+order: -23
 ---
 
 Logo and packaging design developed for CheekyGlo, an accessible-luxury self-care brand. The project focused on creating an original logo mark and mailer box design that balances a polished, elevated identity with the brand’s playful personality, extending its visual language into a distinctive unboxing experience.

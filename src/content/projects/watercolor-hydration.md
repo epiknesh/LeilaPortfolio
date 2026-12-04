@@ -27,17 +27,15 @@ cardImage: /images/curated/watercolor-hydration/SOCMED 1.png
 hero: /images/curated/watercolor-hydration/SOCMED 1.png
 gallery:
   - image: /images/curated/watercolor-hydration/WATERCOLOR HYDRATION_COVER.png
-    size: full
+    size: standard
   - image: /images/curated/watercolor-hydration/WATERCOLOR HYDRATION_FINAL LOGO MARK.png
-    size: full
+    size: standard
   - image: /images/curated/watercolor-hydration/WATERCOLOR HYDRATION_LOGO MARK APPLICATIONS.png
-    size: full
+    size: standard
   - image: /images/curated/watercolor-hydration/WATERCOLOR HYDRATION_PACKAGING CONCEPT.png
-    size: full
-  - image: /images/curated/watercolor-hydration/SOCMED 2.png
-    size: portrait
+    size: standard
   - image: /images/curated/watercolor-hydration/SOCMED 1.png
-    size: wide
+    size: full
 order: -22
 ---
 

@@ -10,18 +10,16 @@ deliverables:
   - Visual Systems
   - Merchandise Illustration & Design
 palette:
-  - hex: '#010101'
-    name: Black
-  - hex: '#ffffff'
-    name: White
-  - hex: '#3e3011'
-    name: Brown Tumbleweed
-  - hex: '#62a476'
-    name: Aqua Forest
-  - hex: '#ccc86c'
-    name: Apache
-  - hex: '#90a3a6'
-    name: Cool Grey
+  - hex: '#57473a'
+    name: Casa Brown
+  - hex: '#6f8658'
+    name: Glade Green
+  - hex: '#73a1b1'
+    name: Moon Stone
+  - hex: '#e2d69c'
+    name: Chalk Yellow
+  - hex: '#f0e9e1'
+    name: Cream Eggshell
 process: Visual references were gathered from client consultation and observation & research of the A-frame architecture, mountainous landscapes, and nature-led hospitality branding. Merchandise design was developed through digital illustration from a provided reference image.
 cardImage: /images/curated/casa-colina/CASA COLINA TOTEBAG.png
 hero: /images/curated/casa-colina/ADDITIONAL PORTFOLIO ASSETS_CC LOGO BLACK.png
